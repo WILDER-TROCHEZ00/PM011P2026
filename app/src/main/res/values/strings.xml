@@ -1,3 +1,14 @@
 <resources>
-    <string name="app_name">PM011P2026</string>
+    <string name="app_name">PM011P2026
+    </string>
+    <string name="nombre">nombre
+    </string>
+    <string name="agregarr">agregar
+    </string>
+    <string name="apellidos">apellidos
+    </string>
+    <string name="correo">correo
+    </string>
+    <string name="edad">edad
+    </string>
 </resources>
